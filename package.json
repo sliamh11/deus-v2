@@ -83,7 +83,7 @@
     "fast-check": "^4.8.0",
     "husky": "^9.1.7",
     "ink-testing-library": "^4.0.0",
-    "lint-staged": "^17.0.8",
+    "lint-staged": "^17.6.3",
     "playwright": "^1.61.1",
     "prettier": "^3.9.4",
     "qrcode-terminal": "^0.12.0",
